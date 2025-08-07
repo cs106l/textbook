@@ -182,7 +182,7 @@ int main() {
 }
 ```
 
-In the above example a variable, `x`, is declared and a reference to that variable is made. So what this means is that the variable `reference` points to the same underlying memory as `x`, so any chance made to `reference` will also be reflected on `x`.
+In the above example a variable, `x`, is declared and a reference to that variable is made. So what this means is that the variable `reference` points to the same underlying memory as `x`, so any changes made to `reference` will also be reflected in `x`.
 
 ```cpp,runnable
 int main() {
